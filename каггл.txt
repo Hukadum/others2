@@ -1,0 +1,12 @@
+CPU: x86_64
+Логические ядра: 4
+RAM, ГБ: 31.3
+Scikit-learn: 1.6.1
+Потоки вычислительных библиотек: [{'user_api': 'openmp', 'internal_api': 'openmp', 'num_threads': 4, 'prefix': 'libgomp', 'filepath': '/usr/local/lib/python3.13/dist-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0', 'version': None}, {'user_api': 'blas', 'internal_api': 'openblas', 'num_threads': 4, 'prefix': 'libscipy_openblas', 'filepath': '/usr/local/lib/python3.13/dist-packages/numpy.libs/libscipy_openblas64_-ff651d7f.so', 'version': '0.3.27', 'threading_layer': 'pthreads', 'architecture': 'Haswell'}, {'user_api': 'blas', 'internal_api': 'openblas', 'num_threads': 4, 'prefix': 'libscipy_openblas', 'filepath': '/usr/local/lib/python3.13/dist-packages/scipy.libs/libscipy_openblas-b75cc656.so', 'version': '0.3.29.dev', 'threading_layer': 'pthreads', 'architecture': 'Haswell'}]
+
+--- РЕЗУЛЬТАТЫ ТЕСТА ---
+Размер матрицы: (12000, 5003)
+Предобработка, сек.: 0.41
+Обучение Huber, сек.: 0.33
+Итераций Huber: 34
+Всего, сек.: 0.74
